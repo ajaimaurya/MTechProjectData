@@ -1,0 +1,9 @@
+Feature,Mean SHAP Importance
+Glucose,0.8612617
+BMI,0.5457804
+Age,0.2683945
+DiabetesPedigreeFunction,0.2640391
+Pregnancies,0.17109087
+Insulin,0.13763954
+SkinThickness,0.060546488
+BloodPressure,0.052035693
